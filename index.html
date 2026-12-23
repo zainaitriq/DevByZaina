@@ -175,20 +175,22 @@
     </div>
     <div class="duo">
       <div class="who rv" dir="ltr">
-        <div class="tbar"><i></i><i></i><i></i><span>zaina@devbyzaina</span></div>
+        <div class="tbar"><i></i><i></i><i></i><span>zaina.qudah@devbyzaina</span></div>
         <pre><span class="dim">$</span> whoami
 <b>Zaina</b>
-<span class="dim">role:</span>  <span class="tg">data &amp; analytics</span>
+<span class="dim">role:</span>  <span class="tg">data engineer</span>
 <span class="dim">leads:</span> Davio
-<span class="dim">loves:</span> clean data, honest numbers</pre>
+<span class="dim">loves:</span> clean data, honest numbers
+<span class="dim">mail:</span>  <a href="mailto:zaina.qudah@devbyzaina.org">zaina.qudah@devbyzaina.org</a></pre>
       </div>
       <div class="who rv" dir="ltr">
-        <div class="tbar"><i></i><i></i><i></i><span>zaina@devbyzaina</span></div>
+        <div class="tbar"><i></i><i></i><i></i><span>zaina.itriq@devbyzaina</span></div>
         <pre><span class="dim">$</span> whoami
 <b>Zaina</b>
-<span class="dim">role:</span>  <span class="or">integration &amp; backend</span>
+<span class="dim">role:</span>  <span class="or">software engineer</span>
 <span class="dim">ships:</span> APIs, apps, automation
-<span class="dim">loves:</span> systems that talk to each other</pre>
+<span class="dim">loves:</span> systems that talk to each other
+<span class="dim">mail:</span>  <a href="mailto:zaina.itriq@devbyzaina.org">zaina.itriq@devbyzaina.org</a></pre>
       </div>
     </div>
   </div>
@@ -200,11 +202,22 @@
       <p class="eyebrow mono"><span class="tg">05</span> / contact</p>
       <h2><span lang="en">Have an idea or a problem?<br><span class="grad">Let's build it.</span></span><span lang="ar">عندك فكرة أو مشكلة؟<br><span class="grad">خلّينا نبنيها.</span></span></h2>
       <p class="lead"><span lang="en">Tell us what you want to build or fix. We'll reply with how we'd approach it. For data projects, the first data health check is free.</span><span lang="ar">احكيلنا شو بدك تبني أو تصلّح، ومنرد عليك بطريقتنا بالتنفيذ. ولمشاريع البيانات، أول فحص لبياناتك مجاني.</span></p>
-      <div class="ways">
-        <a class="way" href="mailto:hello@devbyzaina.org"><span class="mono dim">email</span><b>hello@devbyzaina.org</b></a>
-        <a class="way" href="https://ig.me/m/devbyzaina" target="_blank" rel="noopener"><span class="mono dim">instagram</span><b>@devbyzaina</b></a>
-        <a class="way" href="https://www.linkedin.com/company/devbyzaina" target="_blank" rel="noopener"><span class="mono dim">linkedin</span><b>DevByZaina</b></a>
-      </div>
+      <form class="cform" id="cform" action="https://formsubmit.co/info@devbyzaina.org" method="POST">
+        <input type="hidden" name="_subject" value="New message from devbyzaina.org">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://devbyzaina.org/#contact">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="frow">
+          <label><span class="mono dim"><span lang="en">name</span><span lang="ar">الاسم</span></span><input name="name" required autocomplete="name"></label>
+          <label><span class="mono dim"><span lang="en">email</span><span lang="ar">الإيميل</span></span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+        </div>
+        <label><span class="mono dim"><span lang="en">company (optional)</span><span lang="ar">الشركة (اختياري)</span></span><input name="company" autocomplete="organization"></label>
+        <label><span class="mono dim"><span lang="en">message</span><span lang="ar">رسالتك</span></span><textarea name="message" rows="5" required></textarea></label>
+        <div class="fsend">
+          <button class="btn p" type="submit"><span lang="en">Send message</span><span lang="ar">ابعت الرسالة</span> <span class="arr">→</span></button>
+          <p class="fstatus mono" id="fstatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
       <p class="prompt mono" dir="ltr"><span class="tg">~</span> <span class="dim">$</span> ready when you are<span class="caret"></span></p>
     </div>
   </div>
@@ -214,7 +227,12 @@
 <footer>
   <div class="wrap fin">
     <span class="brand sm"><img src="assets/logo.svg" alt="" width="24" height="24"> DevByZaina</span>
-    <span class="mono dim">© 2026 · Amman, Jordan · Davio by DevByZaina</span>
+    <div class="social">
+      <a href="mailto:info@devbyzaina.org" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6"/></svg></a>
+      <a href="https://www.instagram.com/devbyzaina/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" class="f"/></svg></a>
+      <a href="https://www.linkedin.com/company/devbyzaina" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5v6 M8 7.6v.1 M11.5 16.5v-6 M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1 1 2.1 2.6v3.5"/></svg></a>
+    </div>
+    <span class="mono dim" dir="ltr">© 2026 · Amman, Jordan · Davio by DevByZaina</span>
   </div>
 </footer>
 

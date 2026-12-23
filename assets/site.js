@@ -57,6 +57,28 @@
     c.style.setProperty('--my', (e.clientY - r.top) + 'px');
   }));
 
+
+  /* contact form (FormSubmit AJAX, falls back to normal POST without JS) */
+  const form = document.getElementById('cform');
+  if (form) form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const st = document.getElementById('fstatus'), btn = form.querySelector('button');
+    const ar = root.dataset.l === 'ar';
+    btn.disabled = true; st.className = 'fstatus mono'; st.textContent = ar ? 'عم نبعت…' : 'sending…';
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/info@devbyzaina.org', {
+        method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form)
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) === 'false') throw new Error(j.message || r.status);
+      form.reset(); st.className = 'fstatus mono ok';
+      st.textContent = ar ? '✔ وصلتنا رسالتك، رح نرد عليك قريب.' : '✔ message sent. we\'ll get back to you soon.';
+    } catch (err) {
+      st.className = 'fstatus mono err';
+      st.textContent = ar ? 'ما زبطت. ابعتلنا على info@devbyzaina.org' : 'that didn\'t go through. email us at info@devbyzaina.org';
+    } finally { btn.disabled = false; }
+  });
+
   /* terminal */
   const tb = document.getElementById('tbody');
   const script = [
